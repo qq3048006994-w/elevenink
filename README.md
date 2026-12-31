@@ -2,9 +2,13 @@
 
 **One fixture, nine ready-to-post graphics.** A free football poster maker for club volunteers, coaches and grassroots teams. No signup, no watermark, no photo uploads.
 
-[**Download the offline editor**](https://github.com/qq3048006994-w/elevenink/raw/refs/heads/main/ElevenInk.html) · [Report an issue](https://github.com/qq3048006994-w/elevenink/issues)
+[**Open ElevenInk · 在线制作**](https://elevenink-studio.pages.dev/) · [**Download the offline editor**](https://github.com/qq3048006994-w/elevenink/raw/refs/heads/main/ElevenInk.html) · [Report an issue](https://github.com/qq3048006994-w/elevenink/issues)
 
-<img src="demo.jpg" alt="ElevenInk matchday example with an orange title and a player in a black shirt" width="380">
+[![ElevenInk — One match, nine posts](share.jpg)](https://elevenink-studio.pages.dev/)
+
+[Matchday · 赛前](https://elevenink-studio.pages.dev/) · [Lineup · 首发](https://elevenink-studio.pages.dev/#lineup) · [Full time · 赛果](https://elevenink-studio.pages.dev/#score)
+
+<img src="story.jpg" alt="一场比赛的三种图" width="31%"> <img src="gallery.jpg" alt="赛前首发名单示例" width="31%"> <img src="sponsor.jpg" alt="带赞助商的赛果图示例" width="31%">
 
 ## 用一场比赛做九张海报
 
@@ -26,7 +30,7 @@ Enter your fixture once. Tap either crest to replace it, paste the starters one 
 
 Your edits happen on your device. Text and colours can persist in this browser. Reopen photos and crests after refreshing. The sample teams are fictional and the sample player image was generated with AI. Only use photos and badges you have permission to publish.
 
-## Club kit · 球队定制
+## [Club kit · 球队定制](https://elevenink-studio.pages.dev/#club)
 
 The editor and exports are free. A bespoke single-club edition is quoted at **US$119**. It includes a custom layout, nine graphics, an offline club editor and one revision. Use **Club kit** in the editor to request a quote by email. No charge is made by the app.
 
